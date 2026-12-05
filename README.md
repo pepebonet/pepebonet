@@ -1,73 +1,18 @@
-[![Pepe's GitHub Banner](./assets/bannerpepe.png)](https://pepesjourney.com)
+### Hi, I'm Pepe 👋
 
+I lead forward deployed engineering in Europe at [TetraScience](https://www.tetrascience.com). My team connects lab instruments, ELN and LIMS systems to a scientific data platform for pharma R&D, development and QC labs, and we build with coding agents. I still write code every week. Most of it lives in private repositories.
 
-[![Twitter Badge](https://img.shields.io/badge/Twitter-Profile-informational?style=flat&logo=twitter&logoColor=white&color=1CA2F1)](https://twitter.com/pepeb_5)
-[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-Profile-informational?style=flat&logo=linkedin&logoColor=white&color=0D76A8)](https://www.linkedin.com/in/jose-bonet-giner-2a3993147/)
-[![Hynts Badge](https://img.shields.io/badge/hynts-company-orange)](https://hyntsanalytics.com/)
-[![PepesJourney Badge](https://img.shields.io/badge/pepesjourney-blog-brightgreen)](https://www.pepesjourney.com/)
+Before that I founded Hynts Analytics (2022 to 2024), an EdTech company that sold machine learning software to universities, and did a PhD in machine learning for genomics at IRB Barcelona, with research stays at ETH Zurich and KTH Stockholm.
+
+[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-Profile-informational?style=flat&logo=linkedin&logoColor=white&color=0D76A8)](https://www.linkedin.com/in/pepebonetginer/)
 [![Scholar Badge](https://img.shields.io/badge/publications-scholar-yellow)](https://scholar.google.com/citations?user=jrR9X5IAAAAJ&hl=en&oi=sra)
 
-### Hi there 👋
+## Research code
 
-I  am Pepe, I am the Co-founder and CEO of Hynts Analytics and former Computational Ph.D. student. Hynts is a tech consulting service company, which main goal is to bring business value to companies through AI, ML, and data visualization.
+- [DeepMP](https://github.com/pepebonet/DeepMP): a convolutional network that detects DNA base modifications from nanopore sequencing signals. Published in *Bioinformatics* (2022), first author.
+- [BnpC](https://github.com/cbg-ethz/BnpC): Bayesian non-parametric clustering of single-cell mutation profiles. Published in *Bioinformatics* (2020), joint first author.
+- [nano_damage](https://github.com/pepebonet/nano_damage): detecting sources of DNA damage from nanopore sequencing.
 
-Do you want to know more about me or my career? [pepesjourney.com](https://www.pepesjourney.com/) or [mylinkedin.com](https://www.linkedin.com/in/jose-bonet-giner-2a3993147/)
+## Teaching
 
-Do you want to know more about Hynts Analytics? [hyntsanalytics.com](https://hyntsanalytics.com/)
-
-
-## :pencil: Latest blog Posts
-
-- [Is it necessary to find your passion?](https://www.pepesjourney.com/post/is-it-necessary-to-find-your-passion)
-- [Building a Company after the PhD](https://www.pepesjourney.com/post/building-a-company-after-the-ph-d)
-- [On the Importance of Writing in your Life](https://www.pepesjourney.com/post/on-the-importance-of-writing-in-your-life)
-- [5 Reasons Why Reading Will Change Your Life](https://www.pepesjourney.com/post/5-reasons-why-reading-will-change-your-life)
-- [Top Scientist on the 8 Rules for a PhD](https://www.pepesjourney.com/post/top-spanish-scientist-on-the-8-rules-for-a-phd)
-- [8 Rules for a PhD](https://www.pepesjourney.com/post/8-rules-for-a-phd)
-- [Should I start a PhD? Tips and challenges](https://www.pepesjourney.com/post/should-i-start-a-phd-tips-and-challenges)
-- [What to do after the PhD? (Chapter 1)](https://www.pepesjourney.com/post/what-to-do-after-the-phd)
-- [Pros and cons of Academia (As a PhD)](https://www.pepesjourney.com/post/pros-and-cons-of-academia-as-a-phd)
-- [How did it feel to be in some of the best Universities in the world?](https://www.pepesjourney.com/post/being-in-some-of-the-best-universities-in-the-world)
-- [Who is Pepe Bonet and what is this blog about?](https://www.pepesjourney.com/post/what-is-this-blog-about)
-
-
-## :pushpin: Pinned Repositories 
-
-<a href="https://github.com/pepebonet/DeepMP">
-  <img align="center" style="margin:1rem 0.5rem" src="https://github-readme-stats.vercel.app/api/pin/?username=pepebonet&repo=DeepMP&title_color=ffffff&text_color=c9cacc&icon_color=4AB197&bg_color=1A2B34" />
-</a>
-
-<a href="https://github.com/cbg-ethz/BnpC">
-  <img align="center" style="margin:1rem 0.5rem" src="https://github-readme-stats.vercel.app/api/pin/?username=cbg-ethz&repo=BnpC&title_color=ffffff&text_color=c9cacc&icon_color=4AB197&bg_color=1A2B34" />
-</a>
-
-<br>
-
-<a href="https://github.com/pepebonet/nano_damage">
-  <img align="center" style="margin:1rem 0.5rem" src="https://github-readme-stats.vercel.app/api/pin/?username=pepebonet&repo=nano_damage&title_color=ffffff&text_color=c9cacc&icon_color=4AB197&bg_color=1A2B34" />
-</a>
-
-<a href="https://github.com/pepebonet/contripscore">
-  <img align="center" style="margin:1rem 0.5rem" src="https://github-readme-stats.vercel.app/api/pin/?username=pepebonet&repo=contripscore&title_color=ffffff&text_color=c9cacc&icon_color=4AB197&bg_color=1A2B34" />
-</a>
-
-## :chart_with_upwards_trend: GitHub Stats 
-
-
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=pepebonet&theme=github-compact)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-
-<!--
-**pepebonet/pepebonet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+The material for the Python and AI courses I taught at Esade from 2022 to 2025 is in my public repositories.
